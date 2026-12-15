@@ -219,20 +219,9 @@ Free tiers sleep when idle, so the first request after a pause can take up to a 
 
 ---
 
-## Roadmap
-
-- [ ] Automated tests (unit, API, frontend)
-- [ ] SHAP-based explanations and feature-importance chart
-- [ ] Rate limiting and JWT authentication
-- [ ] PostgreSQL scan history and Redis caching
-- [ ] Docker and CI/CD
-- [ ] Browser extension
-
----
-
 ## Author
 
-**Vik** · [@T3rr0r-101](https://github.com/T3rr0r-101) · vikramarunoff@gmail.com
+**Vikram Arun** · [@T3rr0r-101](https://github.com/T3rr0r-101) · vikramarunoff@gmail.com
 
 ## License
 
