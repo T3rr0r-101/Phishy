@@ -67,17 +67,23 @@ React UI ──HTTP/JSON──► FastAPI ──► preprocess text ──► TF
 
 ## Model performance
 
-Evaluated on a held-out 20% test set (stratified split).
+Evaluated on a held-out 20% test set (16,408 emails, stratified split).
 
 | Metric | Score |
 |---|---|
-| Accuracy | ` 0.9814` |
-| Precision | `0.9846` |
-| Recall | `0.9796` |
-| F1 | `0.9821` |
-| AUC-ROC | `0.9984` |
+| Accuracy | 98.14% |
+| Precision | 98.46% |
+| Recall | 97.96% |
+| F1 | 98.21% |
+| AUC-ROC | 0.9984 |
 | 5-fold CV F1 | `<mean ± std>` |
 
+**Confusion matrix**
+
+| | Predicted safe | Predicted phishing |
+|---|---|---|
+| **Actual safe** | 7,712 | 131 |
+| **Actual phishing** | 175 | 8,390 |
 
 **Honest limitations**
 
