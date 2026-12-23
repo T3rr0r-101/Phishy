@@ -5,9 +5,19 @@ Phishy analyzes email text and URLs and tells you whether they look like phishin
 **Live demo:** `<add your Vercel URL>`  
 **API docs:** `<add your Render URL>/docs`
 
-![Phishy screenshot](docs/screenshot.png)
+## Screenshots
 
-> ⚠️ Phishy is a learning/portfolio project. It is **not** a replacement for a production email security gateway. Don't rely on it as your only defense.
+### Phishing detection
+![Phishing result](docs/result-phishing.png)
+
+### Safe email
+![Safe result](docs/result-safe.png)
+
+### Dashboard with scan history
+![Dashboard](docs/dashboard.png)
+
+### API documentation
+![Swagger UI](docs/api-docs.png)
 
 ---
 
@@ -61,14 +71,13 @@ Evaluated on a held-out 20% test set (stratified split).
 
 | Metric | Score |
 |---|---|
-| Accuracy | `<fill in>` |
-| Precision | `<fill in>` |
-| Recall | `<fill in>` |
-| F1 | `<fill in>` |
-| AUC-ROC | `<fill in>` |
+| Accuracy | ` 0.9814` |
+| Precision | `0.9846` |
+| Recall | `0.9796` |
+| F1 | `0.9821` |
+| AUC-ROC | `0.9984` |
 | 5-fold CV F1 | `<mean ± std>` |
 
-Fill these from `backend/models/training_results.json`.
 
 **Honest limitations**
 
