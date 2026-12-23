@@ -141,10 +141,10 @@ def train_model(X_train, y_train):
     print("This may take 2-5 minutes depending on the CPU...\n")
     
     model = RandomForestClassifier(
-        n_estimators=200,
-        max_depth=None,
-        min_samples_split=5,
-        min_samples_leaf=2,
+        n_estimators=60,
+        max_depth=30,
+        min_samples_split=10,
+        min_samples_leaf=5,
         max_features='sqrt',
         class_weight='balanced',
         random_state=RANDOM_STATE,

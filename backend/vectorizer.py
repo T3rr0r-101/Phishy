@@ -8,7 +8,7 @@ from scipy.sparse import hstack, csr_matrix
 
 def create_tfidf_vectorizer():
     return TfidfVectorizer(
-        max_features=5000,
+        max_features=3000,
         ngram_range=(1, 2),
         min_df=1,
         max_df=0.95,
