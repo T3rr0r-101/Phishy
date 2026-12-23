@@ -1,7 +1,5 @@
 data/
 dataset/
-backend/models/phishy_model.pkl
-backend/models/*.pkl
 backend/models/*.joblib
 # ───────────── Python ─────────────
 backend/venv/

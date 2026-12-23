@@ -2,8 +2,7 @@
 
 Phishy analyzes email text and URLs and tells you whether they look like phishing. It combines a **Random Forest classifier** trained on TF-IDF text features and hand-built URL/email features with **live WHOIS domain-age checks**, and explains *why* something was flagged.
 
-**Live demo:** `<add your Vercel URL>`  
-**API docs:** `<add your Render URL>/docs`
+
 
 ## Screenshots
 
